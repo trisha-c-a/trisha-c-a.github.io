@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-26T10:51:04.972Z",
+  "lastUpdated": "2026-11-15T23:16:37.738Z",
   "refreshStatus": "success",
   "books": [
     {
@@ -255,7 +255,9 @@
       "dateRead": "2026-01-01",
       "yearRead": 2026,
       "hasDate": true,
-      "genres": [],
+      "genres": [
+        "Psychology"
+      ],
       "genreEnrichedFrom": "none"
     },
     {
@@ -268,7 +270,9 @@
       "dateRead": "2026-08-18",
       "yearRead": 2026,
       "hasDate": true,
-      "genres": [],
+      "genres": [
+        "Thriller"
+      ],
       "genreEnrichedFrom": "none"
     }
   ],
@@ -286,8 +290,9 @@
       "Health": 1,
       "True Crime": 1,
       "History": 1,
-      "Thriller": 1,
-      "Self-Help": 2
+      "Thriller": 2,
+      "Self-Help": 2,
+      "Psychology": 1
     },
     "minYear": 2025,
     "maxYear": 2026

@@ -7,7 +7,7 @@ const ROOT_DIR = process.cwd();
 const DATA_FILE = path.join(ROOT_DIR, "data", "books.json");
 const GOODREADS_USER_ID = process.env.GOODREADS_USER_ID;
 const GOODREADS_RSS_URL = GOODREADS_USER_ID
-  ? `https://www.goodreads.com/review/list_rss/${GOODREADS_USER_ID}?shelf=read`
+  ? `https://www.goodreads.com/user/show/${GOODREADS_USER_ID}`
   : "";
 
 function decodeXmlEntities(value) {
